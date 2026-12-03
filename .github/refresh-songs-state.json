@@ -1,5 +1,5 @@
 {
-  "reason": "ERROR: a source collapsed \u2014 almost certainly a failed fetch, not an upstream deletion. Refusing to write. | cahaya: N \u2192 N",
-  "first_seen": "2026-12-02",
-  "last_seen": "2026-12-02"
+  "reason": "ERROR: this run is DEGRADED \u2014 fydt (1 finding(s)). The catalogue below is safe to publish (the degraded source keeps the rows it had last run) but the run is not a success and must not be reported as one. | ",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03"
 }
