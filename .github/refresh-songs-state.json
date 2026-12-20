@@ -1,5 +1,5 @@
 {
-  "reason": "ERROR: this run is DEGRADED \u2014 fydt (1 finding(s)). The catalogue below is safe to publish (the degraded source keeps the rows it had last run) but the run is not a success and must not be reported as one. | ",
-  "first_seen": "2026-12-15",
-  "last_seen": "2026-12-19"
+  "reason": "ERROR: a source collapsed \u2014 almost certainly a failed fetch, not an upstream deletion. Refusing to write. | cdc: N \u2192 N; cgdc: N \u2192 N; fydt: N \u2192 N",
+  "first_seen": "2026-12-20",
+  "last_seen": "2026-12-20"
 }
